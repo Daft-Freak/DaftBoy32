@@ -16,7 +16,7 @@ if(32BLIT_PICO)
 
     if(${PICO_BOARD} STREQUAL "pimoroni_picosystem")
         target_compile_definitions(DaftBoy32 PRIVATE -DDISPLAY_RGB565)
-    elseif(${PICO_ADDON} STREQUAL "pimoroni_picovision")
+    elseif("${PICO_ADDON}" STREQUAL "pimoroni_picovision")
         target_compile_definitions(DaftBoy32 PRIVATE -DDISPLAY_RB_SWAP)
     endif()
 else()
